@@ -1,0 +1,3 @@
+H1;Hotel Primavera;Bogotá;Hotel;180000;4.5;true
+H2;Hostal Central;Bogotá;Hostal;80000;4.0;true
+H3;Apartamento Centro;Medellín;Apartamento;120000;4.2;true

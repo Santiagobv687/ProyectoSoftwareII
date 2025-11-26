@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" prefHeight="614.0" prefWidth="565.0" spacing="20" style="-fx-background-color: white; -fx-padding: 40;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyectosoftwareii.controller.SesionViewController">
+
+    <!-- Título principal -->
+    <Label style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #333333;" text="Inicia sesión o crea una cuenta" />
+
+    <!-- Descripción -->
+    <Label style="-fx-font-size: 14px; -fx-text-fill: #666666; -fx-wrap-text: true; -fx-alignment: center; -fx-max-width: 400;" text="Puedes iniciar sesión con tu cuenta de Booking.com para acceder a nuestros servicios" />
+
+    <!-- Campo de email -->
+    <VBox alignment="CENTER_LEFT" spacing="8" style="-fx-max-width: 400;">
+        <Label style="-fx-font-weight: bold; -fx-font-size: 14px; -fx-text-fill: #333333;" text="E-mail" />
+        <Label style="-fx-font-size: 12px; -fx-text-fill: #666666;" text="Indica tu dirección de email" />
+        <TextField fx:id="txtCorreo" style="-fx-pref-width: 400px; -fx-pref-height: 40px; -fx-background-radius: 3;" />
+    </VBox>
+
+    <!-- Línea divisoria -->
+    <Separator style="-fx-background-color: #e0e0e0; -fx-pref-width: 400;" />
+
+    <!-- Botón continuar con email -->
+    <Button fx:id="txtIniciarSesion" onAction="#procesarInicioSesion" style="-fx-background-color: #0071c2; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-pref-width: 400px; -fx-pref-height: 45px; -fx-background-radius: 3;" text="Continuar con email" />
+
+    <!-- Separador "o" -->
+    <HBox alignment="CENTER" spacing="10" style="-fx-pref-width: 400;">
+        <Separator prefHeight="3.0" prefWidth="95.0" style="-fx-background-color: #e0e0e0; -fx-pref-width: 180;" />
+        <Label style="-fx-text-fill: #666666; -fx-font-size: 12px;" text="o usar una de estas opciones" />
+        <Separator style="-fx-background-color: #e0e0e0; -fx-pref-width: 180;" />
+    </HBox>
+
+    <!-- Botones de redes sociales -->
+    <HBox alignment="CENTER" spacing="15">
+        <!-- Botón 1 (Facebook) -->
+        <Button style="-fx-background-color: #3b5998; -fx-pref-width: 50px; -fx-pref-height: 50px; -fx-background-radius: 3;">
+            <graphic>
+                <!-- Aquí iría el icono de Facebook -->
+                <Label style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px;" text="f" />
+            </graphic>
+        </Button>
+
+        <!-- Botón 2 (Google) -->
+        <Button style="-fx-background-color: #db4437; -fx-pref-width: 50px; -fx-pref-height: 50px; -fx-background-radius: 3;">
+            <graphic>
+                <!-- Aquí iría el icono de Google -->
+                <Label style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px;" text="G" />
+            </graphic>
+        </Button>
+
+        <!-- Botón 3 (Apple) -->
+        <Button style="-fx-background-color: #000000; -fx-pref-width: 50px; -fx-pref-height: 50px; -fx-background-radius: 3;">
+            <graphic>
+                <!-- Aquí iría el icono de Apple -->
+                <Label style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px;" text="A" />
+            </graphic>
+        </Button>
+    </HBox>
+
+    <!-- Términos y condiciones -->
+    <Label prefHeight="32.0" prefWidth="375.0" style="-fx-font-size: 11px; -fx-text-fill: #666666; -fx-wrap-text: true; -fx-alignment: center; -fx-max-width: 400;" text="Al iniciar sesión o al crear una cuenta, aceptas nuestros términos y condiciones y la Política de privacidad" />
+
+    <!-- Footer -->
+    <VBox alignment="CENTER" spacing="5" style="-fx-padding: 20 0 0 0;">
+        <Label style="-fx-font-size: 11px; -fx-text-fill: #999999;" text="Todos los derechos reservados." />
+        <Label style="-fx-font-size: 11px; -fx-text-fill: #999999;" text="Copyright (2006 - 2025) - Booking.com™" />
+    </VBox>
+
+</VBox>

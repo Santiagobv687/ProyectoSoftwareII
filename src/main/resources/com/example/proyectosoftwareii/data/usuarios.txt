@@ -1,0 +1,4 @@
+U1;Ana Gomez;ana@gmail.com;CO
+U2;Carlos Perez;carlos@gmail.com;CO
+bcad8278-f599-4fb1-9181-383074f53662;santiago;santiago@gmail.com;Desconocido
+d55d38d3-29ef-42a3-9417-9f63ac0095cf;juanito;juanito@gmail.com;Desconocido
